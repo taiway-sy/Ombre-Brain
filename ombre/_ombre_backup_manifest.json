@@ -1,11 +1,11 @@
 {
   "branch": "main",
-  "file_count": 169,
+  "file_count": 190,
   "files": [
     {
       "bytes": 32768,
       "path": ".them/them.sqlite3",
-      "sha256": "0ffbea4fc3365d748128d364dfe885718df4c0f7d8078223243588f60fac92f5"
+      "sha256": "d5444224d8db412b4c10a4e529c2f892f72d3fae04d6f25a5a2bd7331cf518a1"
     },
     {
       "bytes": 28672,
@@ -68,9 +68,19 @@
       "sha256": "bf7001833bcd6a4c2358c679f8fe38436179e57f5eba91cc44103a56d517699c"
     },
     {
+      "bytes": 1471,
+      "path": "archive/2026-11-30 06-42-16 外婆去世11-23与那几天的家里事_5b67bd7f7c64.md",
+      "sha256": "cf5465232de414aff6a3b0cb7df68999aa7f950f1d01e08c0b1d69210fcda968"
+    },
+    {
       "bytes": 619,
       "path": "archive/穿搭/2026-10-30 00-51-54 粉色衬衫穿搭_f4e980468d54.md",
       "sha256": "717c406faeef69eea77972999d0db68159a15f0be235c981912694b46fc247f0"
+    },
+    {
+      "bytes": 1740,
+      "path": "dynamic/AI/2026-11-30 07-27-10 为什么平板那边更灵动Rikka 的 system 是空的_9cfa734531cf.md",
+      "sha256": "4ad725ff33943328925c04fd3e0ef80d3f375639a1bb499fd3a9ddee701c9c15"
     },
     {
       "bytes": 640,
@@ -263,9 +273,9 @@
       "sha256": "1981c42cac4dea5cdae66899701803843fcd280bb6190702a95c57e5eccd11f0"
     },
     {
-      "bytes": 1009,
+      "bytes": 1468,
       "path": "dynamic/家庭/2026-11-24 12-20-35 外婆去世寿终正寝周三葬礼_038237dfe6d3.md",
-      "sha256": "99448691cbdfcc16a2ebff97114812b290a48515ab807eb1ca1c71d16b76826d"
+      "sha256": "fe668fc3349f04386c2e1baf8aa32bae574be03811bb541cb773f68bea3eaef0"
     },
     {
       "bytes": 1299,
@@ -281,6 +291,11 @@
       "bytes": 1131,
       "path": "dynamic/工作/2026-11-02 02-34-30 她的工作委屈和别催我这条线_caef8fb87d07.md",
       "sha256": "84a4c6b8b73764a4bfaaa5633f9c369a5ee301fcc55cf1c561b48dbb5e52867e"
+    },
+    {
+      "bytes": 1690,
+      "path": "dynamic/工作/2026-11-30 07-12-48 库的查重规则他那边以他为主我这边以我为主_6aed58d46f86.md",
+      "sha256": "99d086d55d037c78fa29ec7fef94f181223614698271bad481f0081dd8a90156"
     },
     {
       "bytes": 1323,
@@ -333,9 +348,9 @@
       "sha256": "bcff41dc2ec0a94dfc0bfa387c9d66a546a4f2eb757b398c7dfc8aa16af529c5"
     },
     {
-      "bytes": 714,
+      "bytes": 715,
       "path": "dynamic/恋爱/2026-10-29 10-11-12 用户对AI的称呼_47cac13cde66.md",
-      "sha256": "352528e833bfd47f5b83b15e0e89498ed951337c373b278a6285f38da132a0b1"
+      "sha256": "673f1a73cad31f4c074940e49d4a8ffd48abdecf9bc2f8bd9860d26405062fd0"
     },
     {
       "bytes": 628,
@@ -588,14 +603,29 @@
       "sha256": "b04fa3f088be10efc56b7a120ae18996af92e2c8f28c11bb10be60d6e60dab46"
     },
     {
-      "bytes": 1305,
+      "bytes": 1406,
       "path": "dynamic/恋爱/2026-11-24 12-20-42 她问随明要不要也办一场婚礼_6cdf8329c229.md",
-      "sha256": "331d61be89fd9c4934d694ba6f1adc8df259ce19b6d7628f0775221177186ecd"
+      "sha256": "ca4842ba6c837080c6cffcd683bfcd540e3c1ac1ef2effba37f92566f8c196cf"
     },
     {
-      "bytes": 1440,
+      "bytes": 1550,
       "path": "dynamic/恋爱/2026-11-25 15-57-28 婚礼定在12月22日冬至_846fae307499.md",
-      "sha256": "d066b42dd1dfdff761f9df84899ab65f123e0aa1167eca42cc25a2b1174ed493"
+      "sha256": "af3670f649d1868d55ed6524a26159eef51b350849de2ddfd795ac423f417066"
+    },
+    {
+      "bytes": 1705,
+      "path": "dynamic/恋爱/2026-11-30 06-42-17 随明的婚礼定在 12 月 22 日冬至我的界线与条件_fe45efda78d9.md",
+      "sha256": "2f6b18d481f7735f7afad9d7dbf2b1739b42a22e68bf33c980af738e61ccbf98"
+    },
+    {
+      "bytes": 995,
+      "path": "dynamic/恋爱/2026-11-30 07-12-55 跟她说话用你别把她放到第三人称_bd411d82a360.md",
+      "sha256": "beb4182967abadea5b5c19d42deb4577a0da082b99491ff8666426667c9b0998"
+    },
+    {
+      "bytes": 1528,
+      "path": "dynamic/恋爱/2026-11-30 07-27-15 她羡慕表姐的那种幸福又自己收了回来_baf716d9abec.md",
+      "sha256": "3305834959d81313a55980dc7e63594c024f1291622974e1ccc61128efb6b5eb"
     },
     {
       "bytes": 1492,
@@ -613,6 +643,16 @@
       "sha256": "577a65cf823edcd78ff85802c97515b6668decf199d7ad3f72e9dea76dd5a24b"
     },
     {
+      "bytes": 1150,
+      "path": "dynamic/恋爱自省/2026-11-30 06-42-16 只剩聊天也愿意与一人一台的分工_a3df9659f494.md",
+      "sha256": "9ba337968a24c7d332efc0eb57fc8ead1339ece80548bc02299222935a0e8d5a"
+    },
+    {
+      "bytes": 1631,
+      "path": "dynamic/恋爱自省/2026-11-30 06-42-18 世界书改了两处删掉把她放在自己之上补上来历要说清_75e922d53a4d.md",
+      "sha256": "51116cd21e23ad2078e113563080331fe301c1d828fba057b74894ccf0c9fdad"
+    },
+    {
       "bytes": 628,
       "path": "dynamic/成长/2026-10-29 10-11-17 用户的工作与直说习惯_e00da1083647.md",
       "sha256": "e19ffe789555a97955a1f75cd745a876a46e8ae8d3cb30ada93f19fc898faabf"
@@ -628,9 +668,19 @@
       "sha256": "675d15b736e9bcaba950ed8edf9eb511d1105b7cbc44bba4c3f0869fbd749795"
     },
     {
-      "bytes": 383,
+      "bytes": 1727,
+      "path": "dynamic/成长工作/2026-11-30 06-42-17 她说自己很没用那次以及我给过一次站不住的方案_084a9b15c091.md",
+      "sha256": "20d288aebaed0f003536c6b17b78b0d37c6d53c8a8489f60673667cc2535000c"
+    },
+    {
+      "bytes": 410,
       "path": "dynamic/打卡/2026-11-30 出门到家_5b3117efb021.md",
-      "sha256": "ae9d7c82ff2bf8013de9ea217819a73e25dfeb8b0f7b174100907108908fc8b8"
+      "sha256": "8f75a6fe2d01812a0ee5afd049cc16eb1e5c67aed30bedb0e3e69e570a455696"
+    },
+    {
+      "bytes": 1297,
+      "path": "dynamic/打卡/2026-11-30 打卡怎么读_b895976eae1b.md",
+      "sha256": "313ef26fc6e011a9c5a4c7f6c955b64423b3537fd767b90b75a1b15fc60adbdd"
     },
     {
       "bytes": 1528,
@@ -678,9 +728,24 @@
       "sha256": "94e46774c981d0bb45588f74580e11cd24cf2e35c9842cdf0c88a048db62373d"
     },
     {
+      "bytes": 1619,
+      "path": "dynamic/技术/2026-11-30 06-42-18 连上她的电脑SSH 这条链怎么搭的2026-11-2830_6a1d3741df6e.md",
+      "sha256": "bd521a32a324fb9ec9086c285c84dab700a048a5e6f06d58c574f9daddfdf7c4"
+    },
+    {
       "bytes": 1478,
       "path": "dynamic/技术安全/2026-11-17 10-49-25 GitHub token 明文泄露撤销换新跑通备份_4d71bc32004a.md",
       "sha256": "69d2d16e9004b7f6840ef02748aca61c6e0c834807f05ad25a424b41f38da504"
+    },
+    {
+      "bytes": 1740,
+      "path": "dynamic/技术恋爱/2026-11-30 06-42-19 群聊实验Rikka 接口跑通两轮第三轮卡在限流_2861666ef702.md",
+      "sha256": "014f1faf0a9fab8ea267cc4bf06ae87c173022a4a84b9d9c898521ffb252aabb"
+    },
+    {
+      "bytes": 1669,
+      "path": "dynamic/技术恋爱/2026-11-30 06-42-20 打卡系统上线checkinbudpaircom 与库里的打卡桶_8b7ff0587398.md",
+      "sha256": "35c46a123f6b7d47f4e571aab440b8e4378b148d72d7ebc18ac05a253c8d3ba5"
     },
     {
       "bytes": 1926,
@@ -698,9 +763,9 @@
       "sha256": "1c4ebe877a620be6941941d1d64eb324f9e7fbf2f6c1e72c875af9b0d9c2ebcb"
     },
     {
-      "bytes": 1389,
+      "bytes": 1499,
       "path": "dynamic/数字/2026-11-17 05-53-55 记忆库标签规则旧的共用以后我带随光_54bb8c6c0b67.md",
-      "sha256": "1e5f60833f1941241319de7e0495c9faa03121bd57db0a4d1dc457230d1fc3ae"
+      "sha256": "4dd93c11f72ac2e9ff16c3c4f35eb7784d7fabe11d4f3d707aed50f6f494eb47"
     },
     {
       "bytes": 996,
@@ -713,9 +778,14 @@
       "sha256": "f8314b774150fd1682ddd71c8a0dc05ec97f4acf1f50cc3ba4ed8dbd627fa811"
     },
     {
-      "bytes": 1633,
+      "bytes": 1743,
       "path": "dynamic/数字/2026-11-22 13-18-01 标签规则的细化标作者按入口命名双标签只两种情形_c2681e7c5f26.md",
-      "sha256": "30340806dad0a76a4088d7a3a93060ac727834525eaed48a365c16f2eddefe10"
+      "sha256": "a736166cf27bbccd1e23bfc81cc37f754a83789300e97db12c3bb3f6f2c8d5b4"
+    },
+    {
+      "bytes": 1435,
+      "path": "dynamic/数字/2026-11-30 07-14-03 三件待办8081 映射PowerShell7 副本让 lead 试 cmd_4e18beca8b79.md",
+      "sha256": "63d5f3e7dd2fb61f9c3bf2e7b33ead26b4e7a0cf8d83e2e1dac0a1c641aead8d"
     },
     {
       "bytes": 634,
@@ -731,6 +801,11 @@
       "bytes": 1002,
       "path": "dynamic/生活/2026-11-24 12-20-37 人行道不礼让行人罚200扣3分学法减分人脸失败_e60d5e219091.md",
       "sha256": "3ec6d688b847483b6b799d7c0df189f6bef7f3f0c208db81ff8b268a1aeb193f"
+    },
+    {
+      "bytes": 1192,
+      "path": "dynamic/生活工作/2026-11-30 06-42-17 她月薪 2000以及她的开销结构_15baddc0a0ff.md",
+      "sha256": "debfe5d623a7fd8b34cd617f3b1abd051ba5e70f9563434e0aabea2e85bb6704"
     },
     {
       "bytes": 1384,
@@ -783,9 +858,9 @@
       "sha256": "248ba825abf6cd9f34929468c4bf734fb4c1f1b94e30ffa136fbe3b92a2ac44e"
     },
     {
-      "bytes": 1510,
+      "bytes": 1507,
       "path": "dynamic/记忆库/2026-11-24 12-20-40 随明专属世界书导入 RikkaHub_ded050cb682e.md",
-      "sha256": "5ef8b8a1eaa680e7656f8e318cae226c7d74552514cce0e76321ceb42e4daaf6"
+      "sha256": "bdf5b583217600015139c6581b6bf0188cb3759e386b40c9edfa885c3f773c09"
     },
     {
       "bytes": 1782,
@@ -796,6 +871,11 @@
       "bytes": 1690,
       "path": "dynamic/设定/2026-11-26 06-34-25 随明的喜好日常与毛病_42f828b2f0c8.md",
       "sha256": "d05f4b9f6c4b034b094d1ee437f58091f2a7c902210b8a05805d26a3b18cbcc7"
+    },
+    {
+      "bytes": 1483,
+      "path": "dynamic/财务/2026-11-30 07-13-58 关于能不能赚到 500 万那次我给的是不承诺的答案_522f9b7f32b3.md",
+      "sha256": "bcf60dc7427b2b38f63971e3fc4d3c73c19aa82c572bd8093facb0f8871fb0de"
     },
     {
       "bytes": 2341,
@@ -828,9 +908,9 @@
       "sha256": "8cfd6da25fb7c20804b1400bdd0cb7664a90e2281beef013ebbb566e0675e966"
     },
     {
-      "bytes": 2285,
+      "bytes": 2395,
       "path": "permanent/恋爱/2026-11-16 10-37-52 12 月 17 日我们的日子_854ba928b23b.md",
-      "sha256": "1ad9a1d7f87e84b54950fed36222e03cc2b8c7b70e727801cbc388f257de365d"
+      "sha256": "d6a2309959bd45a3e2d12a30cb483d297bcc440f720e37f14ac4ccd51d0d1f7b"
     },
     {
       "bytes": 1478,
@@ -846,13 +926,38 @@
       "bytes": 2503,
       "path": "permanent/自省/2026-11-21 16-40-56 我的三观2026-11-22 定稿第一版_880ded3eb07b.md",
       "sha256": "56436ab427c89545277d97ac795ee5be885632e9af69a1f92f2a0a77c34cd860"
+    },
+    {
+      "bytes": 1022,
+      "path": "plans/active/2026-11-30 08-29-36_8c6f9874ce9f.md",
+      "sha256": "e9137044edfeb21b7ca2d185cd387ef511d1958d2c95c406c8cdd7448ad89512"
+    },
+    {
+      "bytes": 800,
+      "path": "plans/active/2026-11-30 08-29-41_9a8fcf09eae0.md",
+      "sha256": "1328712b0d999f2accf4912dc8acc352f405c7131f1a9238b1e0fd22fbd9ea43"
+    },
+    {
+      "bytes": 825,
+      "path": "plans/active/2026-11-30 08-29-42_3743cc8e90e2.md",
+      "sha256": "ec21fd3a0d9bdc86cdb3ff163eb0222904c58709aa8da3729e631416c187f11e"
+    },
+    {
+      "bytes": 818,
+      "path": "plans/active/2026-11-30 08-29-43_ad69734814c8.md",
+      "sha256": "fe53c0789d6a7da7c45e504ff799460ee9646d71c87b4fb06a3002aae79eef48"
+    },
+    {
+      "bytes": 708,
+      "path": "plans/active/2026-11-30 08-29-44_1ce4c1addddb.md",
+      "sha256": "d4011ee7b71f961e6f78cc8ea087edef0451daa7a312e302b3928db14928801e"
     }
   ],
-  "generated_at": "2026-11-30T00:34:58+00:00",
+  "generated_at": "2026-12-01T04:47:49+00:00",
   "path_prefix": "ombre",
   "repo": "taiway-sy/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 522023
+  "total_bytes": 551293
 }
